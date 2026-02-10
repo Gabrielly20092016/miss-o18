@@ -1,0 +1,6 @@
+palavra =input("otorrinolaringologista")
+print("3 primeiras letras:", palavra[:3])
+print("As 3 últimas letras", palavra[:-3])
+print("Da primeira até a oitava posição:" , palavra[:8])
+print("A palavra invertida:", palavra[::-1] )
+print("De três em trê caracteres:" , palavra[::3])
